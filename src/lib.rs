@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-arch-helpdesk: arch helpdesk component model.
+//! SigmaOS-helpdesk: arch helpdesk component model.
 //!
 //! Real implementation: helpdesks, events, validation, deterministic storage.
 //! Replaces the placeholder stub.

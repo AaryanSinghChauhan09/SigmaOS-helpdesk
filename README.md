@@ -1,4 +1,4 @@
-# SigmaOS-arch-helpdesk
+# SigmaOS-helpdesk
 
 Helpdesk component for SigmaOS inspired by Arch Linux
 

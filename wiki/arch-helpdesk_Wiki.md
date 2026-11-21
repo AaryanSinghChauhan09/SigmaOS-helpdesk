@@ -1,50 +1,50 @@
-# SigmaOS-SigmaOS-arch-helpdesk Component Wiki
+# SigmaOS-SigmaOS-helpdesk Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-arch-helpdesk provides Helpdesk component for SigmaOS inspired by Arch Linux for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-SigmaOS-helpdesk provides Helpdesk component for SigmaOS inspired by Arch Linux for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
 - Single Responsibility
-- SigmaOS-arch-helpdesk Abstraction
-- Fail-Fast on SigmaOS-arch-helpdesk Initialization Errors
-- Deterministic SigmaOS-arch-helpdesk Setup
-- Clear Abstraction Over SigmaOS-arch-helpdesk APIs
-- Composition over Inheritance for SigmaOS-arch-helpdesk extensions
+- SigmaOS-helpdesk Abstraction
+- Fail-Fast on SigmaOS-helpdesk Initialization Errors
+- Deterministic SigmaOS-helpdesk Setup
+- Clear Abstraction Over SigmaOS-helpdesk APIs
+- Composition over Inheritance for SigmaOS-helpdesk extensions
 
 ## Architecture
-SigmaOS-SigmaOS-arch-helpdesk follows a SigmaOS-arch-helpdesk pattern:
-- **SigmaOS-arch-helpdesk Core**: Provides SigmaOS-arch-helpdesk support, SigmaOS-arch-helpdesk management, and SigmaOS-arch-helpdesk tracking
-- **Management**: Supports SigmaOS-arch-helpdesk management, SigmaOS-arch-helpdesk configuration, and SigmaOS-arch-helpdesk lifecycle
-- **Tracking**: Supports SigmaOS-arch-helpdesk status, SigmaOS-arch-helpdesk tracking, and SigmaOS-arch-helpdesk lifecycle
-- **Error Handling**: Fail-fast on invalid SigmaOS-arch-helpdesk configurations or unsupported SigmaOS-arch-helpdesk types
+SigmaOS-SigmaOS-helpdesk follows a SigmaOS-helpdesk pattern:
+- **SigmaOS-helpdesk Core**: Provides SigmaOS-helpdesk support, SigmaOS-helpdesk management, and SigmaOS-helpdesk tracking
+- **Management**: Supports SigmaOS-helpdesk management, SigmaOS-helpdesk configuration, and SigmaOS-helpdesk lifecycle
+- **Tracking**: Supports SigmaOS-helpdesk status, SigmaOS-helpdesk tracking, and SigmaOS-helpdesk lifecycle
+- **Error Handling**: Fail-fast on invalid SigmaOS-helpdesk configurations or unsupported SigmaOS-helpdesk types
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-arch-helpdesk by given configuration
--  - Register a SigmaOS-arch-helpdesk by given name
--  - Get SigmaOS-arch-helpdesk status and SigmaOS-arch-helpdesk availability
--  - Track SigmaOS-arch-helpdesk management and SigmaOS-arch-helpdesk tracking
-- Error types for SigmaOS-arch-helpdesk failure scenarios or unsupported SigmaOS-arch-helpdesk types
+-  - Manage a SigmaOS-helpdesk by given configuration
+-  - Register a SigmaOS-helpdesk by given name
+-  - Get SigmaOS-helpdesk status and SigmaOS-helpdesk availability
+-  - Track SigmaOS-helpdesk management and SigmaOS-helpdesk tracking
+- Error types for SigmaOS-helpdesk failure scenarios or unsupported SigmaOS-helpdesk types
 
 ## Test Structure (Arrange-Act-ASSERT)
 All tests follow the AAA pattern:
-1. **Arrange**: Set up test environment with specific SigmaOS-arch-helpdesk configuration
-2. **Act**: Execute the code under test (SigmaOS-arch-helpdesk init, SigmaOS-arch-helpdesk management)
-3. **Assert**: Verify the expected SigmaOS-arch-helpdesk results
+1. **Arrange**: Set up test environment with specific SigmaOS-helpdesk configuration
+2. **Act**: Execute the code under test (SigmaOS-helpdesk init, SigmaOS-helpdesk management)
+3. **Assert**: Verify the expected SigmaOS-helpdesk results
 
 Example:
 
 
 ## Development
 - Follows Rust best practices with 
-- SigmaOS-arch-helpdesk initialization is best-effort; gracefully degrades on unsupported configurations
-- Comprehensive error types for all SigmaOS-arch-helpdesk failure scenarios
-- Unit tests provided for SigmaOS-arch-helpdesk management and configuration
-- Integration tests for full SigmaOS-arch-helpdesk system with actual SigmaOS-arch-helpdesk integration
+- SigmaOS-helpdesk initialization is best-effort; gracefully degrades on unsupported configurations
+- Comprehensive error types for all SigmaOS-helpdesk failure scenarios
+- Unit tests provided for SigmaOS-helpdesk management and configuration
+- Integration tests for full SigmaOS-helpdesk system with actual SigmaOS-helpdesk integration
 
 ## TODO
-- Add support for additional SigmaOS-arch-helpdesk types
-- Expand SigmaOS-arch-helpdesk capabilities (SigmaOS-arch-helpdesk features, SigmaOS-arch-helpdesk configurations, SigmaOS-arch-helpdesk tracking)
-- Add lifecycle features (SigmaOS-arch-helpdesk tracking, SigmaOS-arch-helpdesk lifecycle, SigmaOS-arch-helpdesk propagation)
-- Create integration tests with actual SigmaOS-arch-helpdesk systems and SigmaOS-arch-helpdesk integration
-- Implement SigmaOS-arch-helpdesk persistence and SigmaOS-arch-helpdesk state management
+- Add support for additional SigmaOS-helpdesk types
+- Expand SigmaOS-helpdesk capabilities (SigmaOS-helpdesk features, SigmaOS-helpdesk configurations, SigmaOS-helpdesk tracking)
+- Add lifecycle features (SigmaOS-helpdesk tracking, SigmaOS-helpdesk lifecycle, SigmaOS-helpdesk propagation)
+- Create integration tests with actual SigmaOS-helpdesk systems and SigmaOS-helpdesk integration
+- Implement SigmaOS-helpdesk persistence and SigmaOS-helpdesk state management
