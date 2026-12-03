@@ -1,6 +1,6 @@
 # SigmaOS-helpdesk
 
-Helpdesk component for SigmaOS inspired by Arch Linux
+Helpdesk component for SigmaOS SigmaOS-native component
 
 - **Category:** System Services
 - **Engine:** support_system
