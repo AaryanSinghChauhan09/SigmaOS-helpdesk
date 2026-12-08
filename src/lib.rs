@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-helpdesk — system support/crash-reporting audit.
 //!
 //! Inspects the crash-reporting pipeline: kernel core_pattern,
