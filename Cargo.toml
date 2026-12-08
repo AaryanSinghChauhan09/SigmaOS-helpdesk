@@ -8,3 +8,7 @@ description = "SigmaOS helpdesk component"
 [lib]
 name = "sigmaos_helpdesk"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-helpdesk"
+path = "src/main.rs"
