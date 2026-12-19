@@ -1,6 +1,6 @@
 ---
 name: sigmaos-helpdesk-maintenance
-description: Maintain SigmaOS-helpdesk (system): Helpdesk component for SigmaOS SigmaOS-native component
+description: "Maintain SigmaOS-helpdesk (system): Helpdesk component for SigmaOS SigmaOS-native component"
 ---
 
 # SigmaOS-helpdesk Maintenance & Parity Skill
