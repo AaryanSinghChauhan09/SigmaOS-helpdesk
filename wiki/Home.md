@@ -1,6 +1,6 @@
 # SigmaOS-helpdesk
 
-Helpdesk component for SigmaOS SigmaOS-native component
+SigmaOS-helpdesk — system support/crash-reporting audit.
 
 ## Overview
 
