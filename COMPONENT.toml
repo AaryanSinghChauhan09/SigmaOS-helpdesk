@@ -3,7 +3,7 @@ name = "SigmaOS-helpdesk"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Helpdesk component for SigmaOS SigmaOS-native component"
+description = "SigmaOS-helpdesk — system support/crash-reporting audit"
 upstream = []
 
 [contract]
