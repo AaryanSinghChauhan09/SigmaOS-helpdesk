@@ -7,7 +7,7 @@ description = "SigmaOS-helpdesk — system support/crash-reporting audit"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-helpdesk", "sigmaos-helpdesk"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
