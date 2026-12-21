@@ -1,10 +1,10 @@
 # SigmaOS-helpdesk Component Wiki
 
-Helpdesk component for SigmaOS SigmaOS-native component
+SigmaOS-helpdesk — system support/crash-reporting audit
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-helpdesk`, `sigmaos-helpdesk`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
