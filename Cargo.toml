@@ -3,7 +3,7 @@ name = "sigmaos-helpdesk"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS helpdesk component"
+description = "SigmaOS-helpdesk — system support/crash-reporting audit"
 
 [lib]
 name = "sigmaos_helpdesk"
