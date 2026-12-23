@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-helpdesk — system support/crash-reporting audit
+- **Description:** System support/crash-reporting audit
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-helpdesk` · Version `0.1.0` · Kind `support_system` · Category `System Services`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

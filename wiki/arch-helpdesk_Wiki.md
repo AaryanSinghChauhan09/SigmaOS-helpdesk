@@ -1,6 +1,6 @@
 # SigmaOS-helpdesk Component Wiki
 
-SigmaOS-helpdesk — system support/crash-reporting audit
+System support/crash-reporting audit
 
 ## Component contract
 

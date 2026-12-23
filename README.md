@@ -1,6 +1,6 @@
 # SigmaOS-helpdesk
 
-- **Description:** SigmaOS-helpdesk — system support/crash-reporting audit
+- **Description:** System support/crash-reporting audit
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~172 non-empty LOC
 - **Tests:** `tests/` present

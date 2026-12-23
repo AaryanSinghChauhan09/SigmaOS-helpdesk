@@ -1,10 +1,10 @@
 # SigmaOS-helpdesk
 
-SigmaOS-helpdesk — system support/crash-reporting audit.
+System support/crash-reporting audit.
 
 ## Overview
 
-`SigmaOS-helpdesk` — SigmaOS-helpdesk — system support/crash-reporting audit. It follows the fleet-wide
+`SigmaOS-helpdesk` — System support/crash-reporting audit. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
